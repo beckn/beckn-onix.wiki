@@ -1,6 +1,6 @@
-# Resource Allocation
+### Resource Allocation
 
-## Team Details
+#### Team Details
 
 | SL No. | Resource            | Role                  | Allocation | Organisation | Phone       | Email                          |
 |--------|---------------------|-----------------------|------------|--------------|-------------|--------------------------------|
