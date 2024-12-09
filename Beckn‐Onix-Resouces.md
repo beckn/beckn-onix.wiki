@@ -1,2 +1,35 @@
-# Beckn-Onix Resources
+### Beckn-Onix Resources
+| S No | Tech Aspects                      | Resource                                  | Link                                                                                                                |
+|------|-----------------------------------|-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|
+| 1    | Beckn Overview                   | Beckn Overview - What is Beckn            | [Video](https://www.youtube.com/watch?v=gefmygtzZR8) \ [What is Beckn PDF](https://becknprotocol.io/wp-content/themes/protocol/images/pdf/what_is_beckn.pdf) |
+| 2    | Open Network Tech Documentation  | Sandbox User Guide                        | [Sandbox User Guide](https://github.com/beckn/beckn-sandbox/blob/main/USER_GUIDE.md)                                 |
+| 3    | Beckn Sandbox                    | Beckn Sandbox                             | [Beckn Sandbox](https://github.com/beckn/beckn-sandbox/blob/main/README.md)                                         |
+| 4    | Postman Collection - Sandbox     | Postman Collection - Sandbox              | [Postman Collection - Sandbox](https://github.com/beckn/beckn-sandbox/blob/main/artefacts/DSEP/dsep-services-sandbox.postman_collection.json) |
+| 5    | Postman Collection - Generic Client Layer | Postman Collection - Generic Client Layer | [Generic Client Layer Postman Collection](https://raw.githubusercontent.com/beckn/generic-client-layer/develop/postman/Generic%20Client%20Layer.postman_collection.json) |
+| 6    | Example JSONs                    | Example JSONs                             | [Sample JSONs](https://github.com/beckn/beckn-sandbox/tree/main/artefacts/DSEP/sample-json/courses)                |
+| 7    | ONIX Documentation for Network Deployments | ONIX User Guide                          | [ONIX User Guide](https://github.com/beckn/beckn-onix/blob/main/docs/user_guide.md)                                  |
+| 8    | ONIX Implementation Guide        | ONIX Implementation Guide                 | [Setup Walkthrough](https://github.com/beckn/beckn-onix/blob/main/docs/setup_walkthrough.md)                        |
 
+
+
+### Beckn-Onix Engineering Resources and Links: 
+| SL No. | Tech Aspects               | Description                                                                                                  | Links |
+|--------|----------------------------|--------------------------------------------------------------------------------------------------------------|-------|
+| 1      | Requirements Documentation | PRD Document: Beckn Onix PRD documentation with functional use cases                                         |       |
+| 2      | Requirements Documentation | Outcome Visualization: Create outcome visualization explaining the customer/end-user journey                 |       |
+| 3      | Design - Architecture      | High-Level Design: Prepare high-level Beckn Onix kernel (Level 1) design document                           |       |
+| 4      | Design - Architecture      | High-Level Design: Prepare high-level Beckn Onix (Level 2) design document                                  |       |
+| 5      | Design - Architecture      | Low-Level Design: Prepare low-level Beckn Onix kernel (Level 1) design document                             |       |
+| 6      | Design - Architecture      | Low-Level Design: Prepare low-level Beckn Onix (Level 2) design document                                    |       |
+| 7      | Documentations             | Release Notes: Write detailed release notes, highlighting new features, resolved issues, and known limitations for users and developers |       |
+| 8      | Documentations             | README: Create a README file providing an overview of the project, setup instructions, and key usage details for developers |       |
+| 9      | Documentations             | Developer Guides: Develop comprehensive guides to onboard developers, including coding standards, workflows, and environment setup instructions |       |
+| 10     | Documentations             | API Documentation: Document APIs with detailed usage examples, parameter descriptions, and response structures for developers and integrators |       |
+| 11     | Documentations             | Installation and Deployment: Prepare detailed installation and deployment guides, ensuring clear instructions for setting up the application in various environments |       |
+| 12     | Documentations             | User Guides: Develop user-friendly manuals covering application features, navigation, and common use cases for end-users |       |
+| 13     | Documentations             | Support Guide: Write support and troubleshooting guides to assist users and admins in addressing common issues and queries. Include FAQs. |       |
+
+
+### Resource Allocation and Team Details  
+
+The resource allocation and team contact details for Beckn ONIX can be accessed [here](https://docs.google.com/spreadsheets/d/1a72-JsVzVMsnCAykCTczn-tRs_thSLfVKd7T1e1VHao/edit?gid=1320410653#gid=1320410653).
