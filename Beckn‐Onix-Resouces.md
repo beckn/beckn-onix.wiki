@@ -15,11 +15,11 @@
 ### Beckn-Onix Engineering Resources and Links: 
 | No. | Tech Aspects               | Description                                                                                                  | Links |
 |--------|----------------------------|--------------------------------------------------------------------------------------------------------------|-------|
-| 1      | Requirements Documentation | PRD Document: Beckn Onix PRD documentation with functional use cases                                         |       |
+| 1      | Requirements Documentation | PRD Document: Beckn Onix PRD documentation with functional use cases                                         | [PRD Link](https://docs.google.com/document/d/1gQ6kZ-N6j1lII_7XWD1IGlosG-mac1LH1QmJpB3UiTE/edit?tab=t.0)     |
 | 2      | Requirements Documentation | Outcome Visualization: Create outcome visualization explaining the customer/end-user journey                 |       |
-| 3      | Design - Architecture      | High-Level Design: Prepare high-level Beckn Onix kernel (Level 1) design document                           |       |
+| 3      | Design - Architecture      | High-Level Design: Prepare high-level Beckn Onix kernel (Level 1) design document                           | [Link](https://docs.google.com/document/d/11ETbYboFm0PJUFDKsGMWSMIrWfmfMX_NVYSi-BDXzvc/edit?tab=t.0)      |
 | 4      | Design - Architecture      | High-Level Design: Prepare high-level Beckn Onix (Level 2) design document                                  |       |
-| 5      | Design - Architecture      | Low-Level Design: Prepare low-level Beckn Onix kernel (Level 1) design document                             |       |
+| 5      | Design - Architecture      | Low-Level Design: Prepare low-level Beckn Onix kernel (Level 1) design document                             |      |
 | 6      | Design - Architecture      | Low-Level Design: Prepare low-level Beckn Onix (Level 2) design document                                    |       |
 | 7      | Documentation             | Release Notes: Write detailed release notes, highlighting new features, resolved issues, and known limitations for users and developers |       |
 | 8      | Documentation             | README: Create a README file providing an overview of the project, setup instructions, and key usage details for developers |       |
