@@ -13,21 +13,24 @@
 
 
 ### Beckn-Onix Engineering Resources and Links: 
+### Beckn-Onix Engineering Resources and Links:
 | No. | Tech Aspects               | Description                                                                                                  | Links |
-|--------|----------------------------|--------------------------------------------------------------------------------------------------------------|-------|
-| 1      | Requirements Documentation | PRD Document: Beckn Onix PRD documentation with functional use cases                                         | [PRD Link](https://docs.google.com/document/d/1gQ6kZ-N6j1lII_7XWD1IGlosG-mac1LH1QmJpB3UiTE/edit?tab=t.0)     |
-| 2      | Requirements Documentation | Outcome Visualization: Create outcome visualization explaining the customer/end-user journey                 |       |
-| 3      | Design - Architecture      | High-Level Design: Prepare high-level Beckn Onix kernel (Level 1) design document                           | [Link](https://docs.google.com/document/d/11ETbYboFm0PJUFDKsGMWSMIrWfmfMX_NVYSi-BDXzvc/edit?tab=t.0)      |
-| 4      | Design - Architecture      | High-Level Design: Prepare high-level Beckn Onix (Level 2) design document                                  |       |
-| 5      | Design - Architecture      | Low-Level Design: Prepare low-level Beckn Onix kernel (Level 1) design document                             |      |
-| 6      | Design - Architecture      | Low-Level Design: Prepare low-level Beckn Onix (Level 2) design document                                    |       |
-| 7      | Documentation             | Release Notes: Write detailed release notes, highlighting new features, resolved issues, and known limitations for users and developers |       |
-| 8      | Documentation             | README: Create a README file providing an overview of the project, setup instructions, and key usage details for developers |       |
-| 9      | Documentation             | Developer Guides: Develop comprehensive guides to onboard developers, including coding standards, workflows, and environment setup instructions |       |
-| 10     | Documentation             | API Documentation: Document APIs with detailed usage examples, parameter descriptions, and response structures for developers and integrators |       |
-| 11     | Documentation             | Installation and Deployment: Prepare detailed installation and deployment guides, ensuring clear instructions for setting up the application in various environments |       |
-| 12     | Documentation             | User Guides: Develop user-friendly manuals covering application features, navigation, and common use cases for end-users |       |
-| 13     | Documentation             | Support Guide: Write support and troubleshooting guides to assist users and admins in addressing common issues and queries. Include FAQs. |       |
+|-----|----------------------------|--------------------------------------------------------------------------------------------------------------|-------|
+| 1   | Requirements Documentation | PRD Document: Beckn Onix PRD documentation with functional use cases                                         | [PRD Link](https://docs.google.com/document/d/1gQ6kZ-N6j1lII_7XWD1IGlosG-mac1LH1QmJpB3UiTE/edit?tab=t.0) |
+| 2   | Requirements Documentation | Outcome Visualization: Create outcome visualization explaining the customer/end-user journey                 |       |
+| 3   | Design - Architecture      | High-Level Design: Prepare high-level Beckn Onix kernel (Level 1) design document                           | [Link](https://docs.google.com/document/d/11ETbYboFm0PJUFDKsGMWSMIrWfmfMX_NVYSi-BDXzvc/edit?tab=t.0) |
+| 4   | Design - Architecture      | High-Level Design: Prepare high-level Beckn Onix (Level 2) design document                                  |       |
+| 5   | Design - Architecture      | Low-Level Design: Prepare low-level Beckn Onix kernel (Level 1) design document                             |       |
+| 6   | Design - Architecture      | Low-Level Design: Prepare low-level Beckn Onix (Level 2) design document                                    | [LLD Link](https://docs.google.com/document/d/1KeEyTSepWivmhNHRimI-UCu8W2tSzFVz9il6pNdA6vo/edit?tab=t.0#heading=h.cnnnrhg4tv7l) |
+| 7   | Documentation             | Release Notes: Write detailed release notes, highlighting new features, resolved issues, and known limitations for users and developers |       |
+| 8   | Documentation             | README: Create a README file providing an overview of the project, setup instructions, and key usage details for developers |       |
+| 9   | Documentation             | Developer Guides: Develop comprehensive guides to onboard developers, including coding standards, workflows, and environment setup instructions |       |
+| 10  | Documentation             | API Documentation: Document APIs with detailed usage examples, parameter descriptions, and response structures for developers and integrators |       |
+| 11  | Documentation             | Installation and Deployment: Prepare detailed installation and deployment guides, ensuring clear instructions for setting up the application in various environments |       |
+| 12  | Documentation             | User Guides: Develop user-friendly manuals covering application features, navigation, and common use cases for end-users |       |
+| 13  | Documentation             | Support Guide: Write support and troubleshooting guides to assist users and admins in addressing common issues and queries. Include FAQs. |       |
+| 14  | Engineering Plan          | Detailed engineering plan outlining tasks, milestones, and timelines                                        | [Engineering Plan](https://docs.google.com/spreadsheets/d/1a72-JsVzVMsnCAykCTczn-tRs_thSLfVKd7T1e1VHao/edit?gid=1320410653#gid=1320410653) |
+| 15  | Requirements Documentation | ONDC-NP Adapter Requirements: Detailed requirements document for ONDC-NP adapter integration                 | [Link](https://docs.google.com/document/d/1wQeQwMw_zBq3DyiK4a1DvceYFVg6syEO7oJWVWw6PBA/edit?tab=t.0#heading=h.7xiav1m13py2) |
 
 
 ### Resource Allocation and Team Details  
