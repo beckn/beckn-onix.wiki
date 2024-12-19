@@ -1,4 +1,4 @@
-### Beckn-Onix Resources
+### Beckn-Onix Existing Resources: 
 | No. | Tech Aspects                      | Resource                                  | Links                                                                                                                |
 |------|-----------------------------------|-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|
 | 1    | Beckn Overview                   | Beckn Overview - What is Beckn            | [Video](https://www.youtube.com/watch?v=gefmygtzZR8) \ [What is Beckn PDF](https://becknprotocol.io/wp-content/themes/protocol/images/pdf/what_is_beckn.pdf) |
@@ -12,7 +12,6 @@
 
 
 
-### Beckn-Onix Engineering Resources and Links: 
 ### Beckn-Onix Engineering Resources and Links:
 | No. | Tech Aspects               | Description                                                                                                  | Links |
 |-----|----------------------------|--------------------------------------------------------------------------------------------------------------|-------|
@@ -21,7 +20,7 @@
 | 3   | Design - Architecture      | High-Level Design: Prepare high-level Beckn Onix kernel (Level 1) design document                           | [Link](https://docs.google.com/document/d/11ETbYboFm0PJUFDKsGMWSMIrWfmfMX_NVYSi-BDXzvc/edit?tab=t.0) |
 | 4   | Design - Architecture      | High-Level Design: Prepare high-level Beckn Onix (Level 2) design document                                  |       |
 | 5   | Design - Architecture      | Low-Level Design: Prepare low-level Beckn Onix kernel (Level 1) design document                             |       |
-| 6   | Design - Architecture      | Low-Level Design: Prepare low-level Beckn Onix (Level 2) design document                                    | [LLD Link](https://docs.google.com/document/d/1KeEyTSepWivmhNHRimI-UCu8W2tSzFVz9il6pNdA6vo/edit?tab=t.0#heading=h.cnnnrhg4tv7l) |
+| 6   | Design - Architecture      | Low-Level Design: Prepare low-level Beckn Onix (Level 2) design document                                    | [LLD Link](https://docs.google.com/document/d/1KeEyTSepWivmhNHRimI-UCu8W2tSzFVz9il6pNdA6vo/edit?tab=t.jzlm26rmh5ih) |
 | 7   | Documentation             | Release Notes: Write detailed release notes, highlighting new features, resolved issues, and known limitations for users and developers |       |
 | 8   | Documentation             | README: Create a README file providing an overview of the project, setup instructions, and key usage details for developers |       |
 | 9   | Documentation             | Developer Guides: Develop comprehensive guides to onboard developers, including coding standards, workflows, and environment setup instructions |       |
