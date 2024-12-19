@@ -1,14 +1,13 @@
 ### Beckn-Onix Existing Resources: 
-| No. | Tech Aspects                      | Resource                                  | Links                                                                                                                |
-|------|-----------------------------------|-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|
-| 1    | Beckn Overview                   | Beckn Overview - What is Beckn            | [Video](https://www.youtube.com/watch?v=gefmygtzZR8) \ [What is Beckn PDF](https://becknprotocol.io/wp-content/themes/protocol/images/pdf/what_is_beckn.pdf) |
-| 2    | Open Network Tech Documentation  | Sandbox User Guide                        | [Sandbox User Guide](https://github.com/beckn/beckn-sandbox/blob/main/USER_GUIDE.md)                                 |
-| 3    | Beckn Sandbox                    | Beckn Sandbox                             | [Beckn Sandbox](https://github.com/beckn/beckn-sandbox/blob/main/README.md)                                         |
-| 4    | Postman Collection - Sandbox     | Postman Collection - Sandbox              | [Postman Collection - Sandbox](https://github.com/beckn/beckn-sandbox/blob/main/artefacts/DSEP/dsep-services-sandbox.postman_collection.json) |
-| 5    | Postman Collection - Generic Client Layer | Postman Collection - Generic Client Layer | [Generic Client Layer Postman Collection](https://raw.githubusercontent.com/beckn/generic-client-layer/develop/postman/Generic%20Client%20Layer.postman_collection.json) |
-| 6    | Example JSONs                    | Example JSONs                             | [Sample JSONs](https://github.com/beckn/beckn-sandbox/tree/main/artefacts/DSEP/sample-json/courses)                |
-| 7    | ONIX Documentation for Network Deployments | ONIX User Guide                          | [ONIX User Guide](https://github.com/beckn/beckn-onix/blob/main/docs/user_guide.md)                                  |
-| 8    | ONIX Implementation Guide        | ONIX Implementation Guide                 | [Setup Walkthrough](https://github.com/beckn/beckn-onix/blob/main/docs/setup_walkthrough.md)                        |
+| No. | Tech Aspects                              | Resource                                   | Links                                                                                                                |
+|------|-------------------------------------------|-------------------------------------------|---------------------------------------------------------------------------------------------------------------------|
+| 1    | Beckn Overview                           | Beckn Overview - What is Beckn            | [Video](https://www.youtube.com/watch?v=gefmygtzZR8) \ [What is Beckn PDF](https://becknprotocol.io/wp-content/themes/protocol/images/pdf/what_is_beckn.pdf) |
+| 2    | Open Network Tech Documentation          | Sandbox User Guide                        | [Sandbox User Guide](https://github.com/beckn/beckn-sandbox/blob/main/USER_GUIDE.md)                                 |
+| 3    | Beckn Sandbox                            | Beckn Sandbox                             | [Beckn Sandbox](https://github.com/beckn/beckn-sandbox/blob/main/README.md)                                         |
+| 4    | ONIX Documentation for Network Deployments | ONIX User Guide                          | [ONIX User Guide](https://github.com/beckn/beckn-onix/blob/main/docs/user_guide.md)                                  |
+| 5    | ONIX Implementation Guide                | ONIX Implementation Guide                 | [Setup Walkthrough](https://github.com/beckn/beckn-onix/blob/main/docs/setup_walkthrough.md)                        |
+| 6    | L2 Configs - Mobility                    | L2 configuration for the ride hailing use case. (Mobility) | [L2 Configuration](https://github.com/beckn/beckn-onix/blob/beckn-onix-v1.0/validation-scripts/l2-config/mobility_ondemandride_1.1.0_openapi_3.1.yaml) |
+| 7    | Postman Collections for Mobility         | Postman collections for mobility use cases that cover validations from the L2. | [Mobility Postman Collection](https://github.com/beckn/beckn-onix/blob/beckn-onix-v1.0/validation-scripts/postman-collection/Mobility/mobility-services-sandbox.postman_collection.json) |
 
 
 
