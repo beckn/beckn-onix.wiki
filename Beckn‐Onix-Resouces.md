@@ -6,10 +6,9 @@
 | 3    | Beckn Sandbox                            | Beckn Sandbox                             | [Beckn Sandbox](https://github.com/beckn/beckn-sandbox/blob/main/README.md)                                         |
 | 4    | ONIX Documentation for Network Deployments | ONIX User Guide                          | [ONIX User Guide](https://github.com/beckn/beckn-onix/blob/main/docs/user_guide.md)                                  |
 | 5    | ONIX Implementation Guide                | ONIX Implementation Guide                 | [Setup Walkthrough](https://github.com/beckn/beckn-onix/blob/main/docs/setup_walkthrough.md)                        |
-| 6    | L2 Configs - Mobility                    | L2 configuration for the ride hailing use case. (Mobility) | [L2 Configuration](https://github.com/beckn/beckn-onix/blob/beckn-onix-v1.0/validation-scripts/l2-config/mobility_ondemandride_1.1.0_openapi_3.1.yaml) |
+| 6    | L2 Configs - Mobility                    | Create an L2 configuration for the ride hailing use case. (Mobility) | [L2 Configuration](https://github.com/beckn/beckn-onix/blob/beckn-onix-v1.0/validation-scripts/l2-config/mobility_ondemandride_1.1.0_openapi_3.1.yaml) |
 | 7    | Postman Collections for Mobility         | Postman collections for mobility use cases that cover validations from the L2. | [Mobility Postman Collection](https://github.com/beckn/beckn-onix/blob/beckn-onix-v1.0/validation-scripts/postman-collection/Mobility/mobility-services-sandbox.postman_collection.json) |
-
-
+| 8    | Beckn-ONIX Specification                 | Beckn-ONIX Specification: v0.2            | [Beckn-ONIX Specification: v0.2](https://docs.google.com/document/d/1NdacgWzpvWphtr1h_JPyMYIKzCOzIe8pYoIACEItLlo/edit?tab=t.0#heading=h.5r7b9nn54wze) |
 
 ### Beckn-Onix Engineering Resources and Links:
 | No. | Tech Aspects               | Description                                                                                                  | Links |
