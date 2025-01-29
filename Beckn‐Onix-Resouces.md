@@ -9,7 +9,6 @@
 | 6    | L2 Configs - Mobility                    | Create an L2 configuration for the ride hailing use case. (Mobility) | [L2 Configuration](https://github.com/beckn/beckn-onix/blob/beckn-onix-v1.0/validation-scripts/l2-config/mobility_ondemandride_1.1.0_openapi_3.1.yaml) |
 | 7    | Postman Collections for Mobility         | Postman collections for mobility use cases that cover validations from the L2. | [Mobility Postman Collection](https://github.com/beckn/beckn-onix/blob/beckn-onix-v1.0/validation-scripts/postman-collection/Mobility/mobility-services-sandbox.postman_collection.json) |
 | 8    | Beckn-ONIX Specification                 | Beckn-ONIX Specification: v0.2            | [Beckn-ONIX Specification: v0.2](https://docs.google.com/document/d/1NdacgWzpvWphtr1h_JPyMYIKzCOzIe8pYoIACEItLlo/edit?tab=t.0#heading=h.5r7b9nn54wze) |
-
 ### Beckn-Onix Engineering Resources and Links:
 | No. | Tech Aspects               | Description                                                                                                  | Links |
 |-----|----------------------------|--------------------------------------------------------------------------------------------------------------|-------|
@@ -31,6 +30,7 @@
 | 16  | Documentation              | Support Guide: Write support and troubleshooting guides to assist users and admins in addressing common issues and queries. Include FAQs. |       |
 | 17  | Engineering Plan           | Detailed engineering plan outlining tasks, milestones, and timelines                                        | [Engineering Plan](https://docs.google.com/spreadsheets/d/1a72-JsVzVMsnCAykCTczn-tRs_thSLfVKd7T1e1VHao/edit?gid=1320410653#gid=1320410653) |
 | 18  | Requirements Documentation | ONDC-NP Adapter Requirements: Detailed requirements document for ONDC-NP adapter integration                 | [Link](https://docs.google.com/document/d/1wQeQwMw_zBq3DyiK4a1DvceYFVg6syEO7oJWVWw6PBA/edit?tab=t.0#heading=h.7xiav1m13py2) |
+| 19  | Plugin Framework TDD       | BECKN-ONIX: Plugin Framework TDD                                                                             | [Link](https://docs.google.com/document/d/1LAwG2E_y2VhZZmE4Hw3vw_UIiANY-n825Xy-RpxWikQ/edit?resourcekey=0-mwaDnwge5_ca8OyjgOgMfw&tab=t.0#heading=h.xzptrog8pyxf) |
 
 
 ### Resource Allocation and Team Details  
