@@ -35,6 +35,7 @@
 | 18  | Requirements Documentation | ONDC-NP Adapter Requirements: Detailed requirements document for ONDC-NP adapter integration | [Link](https://docs.google.com/document/d/1wQeQwMw_zBq3DyiK4a1DvceYFVg6syEO7oJWVWw6PBA/edit?tab=t.0#heading=h.7xiav1m13py2) |
 | 19  | Plugin Framework TDD       | BECKN-ONIX: Plugin Framework TDD | [Link](https://docs.google.com/document/d/1LAwG2E_y2VhZZmE4Hw3vw_UIiANY-n825Xy-RpxWikQ/edit?resourcekey=0-mwaDnwge5_ca8OyjgOgMfw&tab=t.0#heading=h.xzptrog8pyxf) |
 | 20  | GitHub Dev Workflow               | GitHub Dev Workflow | [Link](https://docs.google.com/document/d/1k1O32qhrOFZDRSCHaMnnYsWjLChwKsB6NYxVP24M8-w/edit?pli=1&resourcekey=0-pZRcdeMQMHx4ibeHn0EshA&tab=t.0#heading=h.98p22jbe4ojb) |
+| 21  | ONIX Repository folder structure            | ONIX Repository folder structure | [Link](https://docs.google.com/document/d/17W905EaVZmRUFvy27vPvUPxFKZYe47Cx92qyAafqk5Q/edit?resourcekey=0-6MkufjU8MG1LODWPJUBqiA&tab=t.0) |
 
 ----
 
