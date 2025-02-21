@@ -24,19 +24,20 @@
 | 7  | Low-Level Design           | Prepare low-level Beckn Onix (Level 2) design document | [Link](https://docs.google.com/document/d/1KeEyTSepWivmhNHRimI-UCu8W2tSzFVz9il6pNdA6vo/edit?tab=t.jzlm26rmh5ih) |
 | 8  | Engineering Plan           | Detailed engineering plan outlining tasks, milestones, and timelines | [Link](https://docs.google.com/spreadsheets/d/1a72-JsVzVMsnCAykCTczn-tRs_thSLfVKd7T1e1VHao/edit?gid=1320410653#gid=1320410653) |
 | 9  | Requirements Documentation | ONDC-NP Adapter Requirements: Detailed requirements document for ONDC-NP adapter integration | [Link](https://docs.google.com/document/d/1wQeQwMw_zBq3DyiK4a1DvceYFVg6syEO7oJWVWw6PBA/edit?tab=t.0#heading=h.7xiav1m13py2) |
-| 10  | Plugin Framework TDD       | BECKN-ONIX: Plugin Framework TDD | [Link](https://docs.google.com/document/d/1LAwG2E_y2VhZZmE4Hw3vw_UIiANY-n825Xy-RpxWikQ/edit?resourcekey=0-mwaDnwge5_ca8OyjgOgMfw&tab=t.0#heading=h.xzptrog8pyxf) |
-| 11  | GitHub Dev Workflow        | GitHub Dev Workflow | [Link](https://docs.google.com/document/d/1k1O32qhrOFZDRSCHaMnnYsWjLChwKsB6NYxVP24M8-w/edit?pli=1&resourcekey=0-pZRcdeMQMHx4ibeHn0EshA&tab=t.0#heading=h.98p22jbe4ojb) |
-| 12  | ONIX Repository folder structure | ONIX Repository folder structure | [Link](https://docs.google.com/document/d/17W905EaVZmRUFvy27vPvUPxFKZYe47Cx92qyAafqk5Q/edit?resourcekey=0-6MkufjU8MG1LODWPJUBqiA&tab=t.0) |
-| 13  | Design - Plugin            | Beckn-Onix Schema validation Plugin Design | [Link](https://docs.google.com/document/d/1RtfG9AUN2aCDNhXGf7F9eRQsWZsyEEwMaSDS_JVWSKw/edit?usp=sharing) |
-| 14  | Design - Architecture      | High-Level Design: Prepare high-level Beckn Onix (Level 2) design document | |
-| 15  | Design - Architecture      | Low-Level Design: Prepare low-level Beckn Onix kernel (Level 1) design document | |
-| 16  | Documentation              | Release Notes: Write detailed release notes, highlighting new features, resolved issues, and known limitations for users and developers | |
-| 17  | Documentation              | README: Create a README file providing an overview of the project, setup instructions, and key usage details for developers | |
-| 18  | Documentation              | Developer Guides: Develop comprehensive guides to onboard developers, including coding standards, workflows, and environment setup instructions | |
-| 19  | Documentation              | API Documentation: Document APIs with detailed usage examples, parameter descriptions, and response structures for developers and integrators | |
-| 20  | Documentation              | Installation and Deployment: Prepare detailed installation and deployment guides, ensuring clear instructions for setting up the application in various environments | |
-| 21  | Documentation              | User Guides: Develop user-friendly manuals covering application features, navigation, and common use cases for end-users | |
-| 22  | Documentation              | Support Guide: Write support and troubleshooting guides to assist users and admins in addressing common issues and queries. Include FAQs. | |
+| 10 | Plugin Framework TDD       | BECKN-ONIX: Plugin Framework TDD | [Link](https://docs.google.com/document/d/1LAwG2E_y2VhZZmE4Hw3vw_UIiANY-n825Xy-RpxWikQ/edit?resourcekey=0-mwaDnwge5_ca8OyjgOgMfw&tab=t.0#heading=h.xzptrog8pyxf) |
+| 11 | GitHub Dev Workflow        | GitHub Dev Workflow | [Link](https://docs.google.com/document/d/1k1O32qhrOFZDRSCHaMnnYsWjLChwKsB6NYxVP24M8-w/edit?pli=1&resourcekey=0-pZRcdeMQMHx4ibeHn0EshA&tab=t.0#heading=h.98p22jbe4ojb) |
+| 12 | ONIX Repository folder structure | ONIX Repository folder structure | [Link](https://docs.google.com/document/d/17W905EaVZmRUFvy27vPvUPxFKZYe47Cx92qyAafqk5Q/edit?resourcekey=0-6MkufjU8MG1LODWPJUBqiA&tab=t.0) |
+| 13 | Beckn-Onix Schema validation Plugin Design           | Beckn-Onix Schema validation Plugin Design | [Link](https://docs.google.com/document/d/1RtfG9AUN2aCDNhXGf7F9eRQsWZsyEEwMaSDS_JVWSKw/edit?usp=sharing) |
+| 14 | Proxy Routing Module Plugin Design           | Proxy Routing Module Plugin Design | [Link](https://docs.google.com/document/d/1O92K7AOj--oXgeovv5E_u4QXjFonHwpRMXwmOjh3lyI/edit?usp=sharing) |
+| 15 | Design - Architecture      | High-Level Design: Prepare high-level Beckn Onix (Level 2) design document | |
+| 16 | Design - Architecture      | Low-Level Design: Prepare low-level Beckn Onix kernel (Level 1) design document | |
+| 17 | Documentation              | Release Notes: Write detailed release notes, highlighting new features, resolved issues, and known limitations for users and developers | |
+| 18 | Documentation              | README: Create a README file providing an overview of the project, setup instructions, and key usage details for developers | |
+| 19 | Documentation              | Developer Guides: Develop comprehensive guides to onboard developers, including coding standards, workflows, and environment setup instructions | |
+| 20 | Documentation              | API Documentation: Document APIs with detailed usage examples, parameter descriptions, and response structures for developers and integrators | |
+| 21 | Documentation              | Installation and Deployment: Prepare detailed installation and deployment guides, ensuring clear instructions for setting up the application in various environments | |
+| 22 | Documentation              | User Guides: Develop user-friendly manuals covering application features, navigation, and common use cases for end-users | |
+| 23 | Documentation              | Support Guide: Write support and troubleshooting guides to assist users and admins in addressing common issues and queries. Include FAQs. | |
 
 ----
 
