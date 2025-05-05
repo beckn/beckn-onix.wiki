@@ -29,15 +29,21 @@
 | 12 | ONIX Repository folder structure | ONIX Repository folder structure | [Link](https://docs.google.com/document/d/17W905EaVZmRUFvy27vPvUPxFKZYe47Cx92qyAafqk5Q/edit?resourcekey=0-6MkufjU8MG1LODWPJUBqiA&tab=t.0) |
 | 13 | Beckn-Onix Schema validation Plugin Design           | Beckn-Onix Schema validation Plugin Design | [Link](https://docs.google.com/document/d/1RtfG9AUN2aCDNhXGf7F9eRQsWZsyEEwMaSDS_JVWSKw/edit?usp=sharing) |
 | 14 | Proxy Routing Module Plugin Design           | Proxy Routing Module Plugin Design | [Link](https://docs.google.com/document/d/1O92K7AOj--oXgeovv5E_u4QXjFonHwpRMXwmOjh3lyI/edit?usp=sharing) |
-| 15 | Design - Architecture      | High-Level Design: Prepare high-level Beckn Onix (Level 2) design document | |
-| 16 | Design - Architecture      | Low-Level Design: Prepare low-level Beckn Onix kernel (Level 1) design document | |
-| 17 | Documentation              | Release Notes: Write detailed release notes, highlighting new features, resolved issues, and known limitations for users and developers | |
-| 18 | Documentation              | README: Create a README file providing an overview of the project, setup instructions, and key usage details for developers | |
-| 19 | Documentation              | Developer Guides: Develop comprehensive guides to onboard developers, including coding standards, workflows, and environment setup instructions | |
-| 20 | Documentation              | API Documentation: Document APIs with detailed usage examples, parameter descriptions, and response structures for developers and integrators | |
-| 21 | Documentation              | Installation and Deployment: Prepare detailed installation and deployment guides, ensuring clear instructions for setting up the application in various environments | |
-| 22 | Documentation              | User Guides: Develop user-friendly manuals covering application features, navigation, and common use cases for end-users | |
-| 23 | Documentation              | Support Guide: Write support and troubleshooting guides to assist users and admins in addressing common issues and queries. Include FAQs. | |
+| 15 | Design - Architecture      | [Draft] Publisher Plugin Design | [Link](https://docs.google.com/document/d/1NISqeXFDG-WuVcS5lSeAooltTUpbIULA3aGdSynFPh4/edit?tab=t.0#heading=h.3gg4h9bhfhqn) |
+| 16 | Design - Architecture      | Redis Plugin Design | [Link](https://docs.google.com/document/d/1spCiLOK7-ws0AHhZdrqmU__ZFyfRkE2ZTS4_a8hWuJA/edit?tab=t.0#heading=h.ufjypsqxz3k2) |
+| 17 | Design - Architecture      | BECKN-ONIX Network Observability: Logs Forwarding Mechanism for GCP | [Link](https://docs.google.com/document/d/1euBJmnJZ_-XIUVw-IMBIcgti0sl6VU49mVpI_m--He4/edit?resourcekey=0-uLbjm1r5L5CU9JuFaCT0Yg&tab=t.0#heading=h.xzptrog8pyxf) |
+| 18 | Design - Architecture      | [EXT] Scope of Work: Beckn Onix | [Link](https://docs.google.com/document/d/1nePQOIX6vSTfgLai1w6lPTBlImyHg8lM2gGuw0lLLBU/edit?resourcekey=0-faM_VK7ATgbGwU9yjHGIGQ&tab=t.0#heading=h.4ixng8i5t17o) |
+| 19 | Design - Architecture      | Integration and Performance Testing Plan for Beckn-ONIX | [Link](https://docs.google.com/document/d/1nCcOyAxYW1JD6dtkLjs54s-mYQ_63dcnHvcsBPBwLSI/edit?tab=t.0#heading=h.fyd8gr9juuws) |
+| 20 | Design - Architecture      | Onix: Multi Registry + Demo Set-up | [Link](https://docs.google.com/document/d/1bJqiiMtrfDAeJTQFUNhxj3GTcJ8ot0jJCDPUG4EdZss/edit?tab=t.2pq5iwnomq4j) |
+| 21 | Design - Architecture      | BECKN ADAPTER – INSTALLER | [Link](https://drive.google.com/file/d/163K_xHVSsnCVcdxW_zrVS79SyQmhMR8G/view?resourcekey=0-_gen9cZ1IsVxzXe1yvTu0w) |
+| 22 | Documentation              | Release Notes: Write detailed release notes, highlighting new features, resolved issues, and known limitations for users and developers | |
+| 23 | Documentation              | README: Create a README file providing an overview of the project, setup instructions, and key usage details for developers | |
+| 24 | Documentation              | Developer Guides: Develop comprehensive guides to onboard developers, including coding standards, workflows, and environment setup instructions | |
+| 25 | Documentation              | API Documentation: Document APIs with detailed usage examples, parameter descriptions, and response structures for developers and integrators | |
+| 26 | Documentation              | Installation and Deployment: Prepare detailed installation and deployment guides, ensuring clear instructions for setting up the application in various environments | |
+| 27 | Documentation              | User Guides: Develop user-friendly manuals covering application features, navigation, and common use cases for end-users | |
+| 28 | Documentation              | Support Guide: Write support and troubleshooting guides to assist users and admins in addressing common issues and queries. Include FAQs. | |
+
 
 ----
 
