@@ -13,6 +13,8 @@
 ---
 ### Beckn-Onix Engineering Resources and Links:
 
+<!-- Row Header Background Color: #1589F0 -->
+
 | No. | Tech Aspect | Resource | Link |
 |----|----------------------------------|----------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------|
 | 1  | Requirements Documentation | PRD: Beckn-Onix Network Platform requirements | [Link](https://docs.google.com/document/d/1LZxgvW6xcur9svtvUScifP-3Wogv_F_hfZiJh1k67_k/edit?tab=t.0#heading=h.ce7y1785ih0o) |
@@ -36,13 +38,15 @@
 | 19 | Design - Architecture      | Integration and Performance Testing Plan for Beckn-ONIX | [Link](https://docs.google.com/document/d/1nCcOyAxYW1JD6dtkLjs54s-mYQ_63dcnHvcsBPBwLSI/edit?tab=t.0#heading=h.fyd8gr9juuws) |
 | 20 | Design - Architecture      | Onix: Multi Registry + Demo Set-up | [Link](https://docs.google.com/document/d/1bJqiiMtrfDAeJTQFUNhxj3GTcJ8ot0jJCDPUG4EdZss/edit?tab=t.2pq5iwnomq4j) |
 | 21 | Design - Architecture      | BECKN ADAPTER – INSTALLER | [Link](https://drive.google.com/file/d/163K_xHVSsnCVcdxW_zrVS79SyQmhMR8G/view?resourcekey=0-_gen9cZ1IsVxzXe1yvTu0w) |
-| 22 | Documentation              | Release Notes: Write detailed release notes, highlighting new features, resolved issues, and known limitations for users and developers | |
-| 23 | Documentation              | README: Create a README file providing an overview of the project, setup instructions, and key usage details for developers | |
-| 24 | Documentation              | Developer Guides: Develop comprehensive guides to onboard developers, including coding standards, workflows, and environment setup instructions | |
-| 25 | Documentation              | API Documentation: Document APIs with detailed usage examples, parameter descriptions, and response structures for developers and integrators | |
-| 26 | Documentation              | Installation and Deployment: Prepare detailed installation and deployment guides, ensuring clear instructions for setting up the application in various environments | |
-| 27 | Documentation              | User Guides: Develop user-friendly manuals covering application features, navigation, and common use cases for end-users | |
-| 28 | Documentation              | Support Guide: Write support and troubleshooting guides to assist users and admins in addressing common issues and queries. Include FAQs. | |
+| 22 | Design - Architecture      | ONDC - API Contract for Retail (v1.2.0) | [Link](https://docs.google.com/document/d/1brvcltG_DagZ3kGr1ZZQk4hG4tze3zvcxmGV4NMTzr8/edit?tab=t.0) |
+| 23 | Documentation              | Release Notes: Write detailed release notes, highlighting new features, resolved issues, and known limitations for users and developers | |
+| 24 | Documentation              | README: Create a README file providing an overview of the project, setup instructions, and key usage details for developers | |
+| 25 | Documentation              | Developer Guides: Develop comprehensive guides to onboard developers, including coding standards, workflows, and environment setup instructions | |
+| 26 | Documentation              | API Documentation: Document APIs with detailed usage examples, parameter descriptions, and response structures for developers and integrators | |
+| 27 | Documentation              | Installation and Deployment: Prepare detailed installation and deployment guides, ensuring clear instructions for setting up the application in various environments | |
+| 28 | Documentation              | User Guides: Develop user-friendly manuals covering application features, navigation, and common use cases for end-users | |
+| 29 | Documentation              | Support Guide: Write support and troubleshooting guides to assist users and admins in addressing common issues and queries. Include FAQs. | |
+
 
 
 ----
